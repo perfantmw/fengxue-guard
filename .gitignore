@@ -1,0 +1,46 @@
+# ===== 签名材料：私钥与口令绝不进版本库（任意层级）=====
+**/*.keystore
+**/store.pass
+tools/*.keystore
+tools/store.pass
+
+# ===== 构建中间产物与打包结果 =====
+build/
+dist/
+恶搞版/build/
+恶搞版/dist/
+
+# ===== Android SDK 工具链（405 MB，自行下载；build.ps1 会找 sdk\ 或 ..\sdk\）=====
+sdk/
+
+# ===== 参考源码：AGPL 上游副本，体积大，按需自取 =====
+参考/
+
+# ===== 测试样本：不发布 =====
+*.apk.lab
+sample/
+风雪防护测试病毒目录/
+
+# ===== 重复副本：源码工程是同一份源码的可构建拷贝，app/tools/build.ps1 全在根目录 =====
+源码工程/
+源码工程/**
+
+# ===== 临时脚本 / UI dump / 构建日志（只匹配根目录）=====
+/a11ytest.sh
+/q.sh
+/g.sh
+/msql.sh
+/u*.xml
+/ui*.xml
+/*_log.txt
+/javac_*.txt
+/before.txt
+/after.txt
+/源码工程.zip
+
+# ===== 恶搞分支的生成原图（2.4 MB，用完即弃）=====
+恶搞版/assets_src/
+# ===== 工具包副本（136 MB×2，不属于源码）=====
+**/cmdtools.zip
+**/cmdtools_tmp/
+

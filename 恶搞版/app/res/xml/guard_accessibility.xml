@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  无障碍服务配置。
+  只请求「观察窗口内容」和「执行全局动作 / 点击」两件事，不做输入法、不做手势录制。
+  eventTypes 只收窗口状态变化：锁机样本唯一露出来的东西就是「又有一个窗口跑到最前面」。
+-->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityEventTypes="typeWindowStateChanged|typeWindowsChanged"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:accessibilityFlags="flagReportViewIds|flagRetrieveInteractiveWindows"
+    android:canPerformGestures="false"
+    android:canRetrieveWindowContent="true"
+    android:canRequestFilterKeyEvents="true"
+    android:description="@string/accessibility_desc"
+    android:notificationTimeout="60"
+    android:settingsActivity="com.fengxue.guard.MainActivity" />

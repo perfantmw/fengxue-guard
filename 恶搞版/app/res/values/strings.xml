@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">奶蛙防护</string>
+    <string name="accessibility_desc">奶蛙防护（恶搞版）：用于在被锁屏/被抢前台时替你按「回到桌面」，并在系统卸载确认框里自动点确认。只识别本应用发起的处置，不读取其他应用的账号、密码和聊天内容。</string>
+</resources>
