@@ -3,17 +3,26 @@
 一个**真正做检测**的 Android 本地安全工具：可达调用图 + 本地小模型行为裁决 + DEX 级特征码查杀 + DNS 层域名过滤 + 系统入口体检 + 摇一摇卸载前台应用。
 纯 Java + 系统框架 API 实现，零第三方依赖（Shizuku API 库由 AAR 直接解出内联），238 KB，源码全部可见。
 
-## 许可证：AGPL-3.0
+## 许可证：MIT + NO CLAUDE（MITNC-1.0）
 
-本项目以 **GNU Affero General Public License v3.0** 发布，全文见仓库根的 [`LICENSE`](LICENSE)。
+本项目以 **MIT + NO CLAUDE License (MITNC-1.0)** 发布，全文见仓库根的 [`LICENSE`](LICENSE)。
 
-选这个协议不是随手挑的。本项目在实现思路上参考了**游龙安全**（参考副本 `youlong-security-main`，
-其自身以 AGPL-3.0 发布）：Shizuku 13 下 `IShizukuService.newProcess` 的调用路径、黑名单查杀的
-组织形态（本地库 + 扫描器 + 自动处置三层）都来自对它的阅读与借鉴。AGPL 的传染性覆盖衍生作品，
-与其事后争"哪几行算抄"，不如整体按同一协议发布，不留例外条款。
+这是一份 MIT 式的宽松协议，唯一例外是：**Anthropic, PBC 及其关联实体、代表其行事的人员，
+以及为其利益运行的 Claude / Claude Code / ClaudeBot 等模型与爬虫，被明确排除在授权范围之外**
+——不得访问、复制、训练、微调、蒸馏或评估本项目。其他人不受影响。
 
-- 分发（打包进自己的 App、做成在线服务、或改个名字上架）都必须同样以 AGPL-3.0 公开完整对应源码；
-- 必须保留原作者署名与本许可证；不得闭源商用。
+- 你可以自由使用、修改、分发，**包括闭源商用**，只需保留版权声明与本协议；
+- 任何再分发或衍生作品必须继续携带同一条排除条款，向 Anthropic 的转授权一律无效；
+- 该协议属于 **source-available**，不是 OSI 认证的开源协议（OSI 开源定义禁止针对特定组织设限），
+  GitHub 会标记为"其他 / 自定义许可协议"。
+
+**历史版本**：本协议生效之前的提交（含 `098a99e` 首次开源提交）仍以 **AGPL-3.0** 发布，
+该授权不可撤销，全文保留在 [`LICENSE-AGPL-3.0`](LICENSE-AGPL-3.0)。
+
+**关于游龙安全**：本项目在实现思路上参考了**游龙安全**（`youlong-security-main`，AGPL-3.0）：
+Shizuku 13 下 `IShizukuService.newProcess` 的调用路径、黑名单查杀的组织形态（本地库 + 扫描器 +
+自动处置三层）来自对它的阅读与借鉴；`VirusDb` / `VirusScanner` 为自研实现，未复制其代码或数据。
+如后续确认存在代码级衍生，相应部分仍受 AGPL-3.0 约束。
 
 **致谢**
 
